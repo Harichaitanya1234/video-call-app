@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@zegocloud/zego-uikit-prebuilt": "^2.15.0",
+    "react-router-dom": "^7.6.3"
+  }
+}
